@@ -1,5 +1,3 @@
-Templates for Tickets/Issues
------------------------------
 The following templates should be used when submitting tickets of various types:
 
 ### Bug
